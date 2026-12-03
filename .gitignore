@@ -1,0 +1,24 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data (large raw files only — processed data and the trained model are
+# required at runtime on Render, so they are intentionally committed)
+backend/data/*.tsv
+backend/data/*.csv
+backend/data/*.gz
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db

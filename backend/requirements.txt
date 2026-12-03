@@ -1,0 +1,18 @@
+# Install CPU-only PyTorch first so pip does not pull the ~2GB CUDA build on Linux.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+fastapi
+uvicorn
+python-multipart
+requests
+pytesseract
+torch==2.15.0+cpu
+torch-geometric
+rdkit
+numpy
+python-dotenv
+pillow
+pymongo
+bcrypt
+pyjwt
+email-validator
