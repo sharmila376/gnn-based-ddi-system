@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, Link, useNavigate, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Link, useNavigate, useLocation, Navigate } from 'react-router-dom';
 import { Pill, LogOut, User } from 'lucide-react';
 import { AppProvider, useAppContext } from './context/AppContext';
 import Home from './pages/Home';
@@ -18,10 +18,8 @@ const isAuthPage = (path: string) =>
 
 const ProtectedRoute = ({ children }: { children: ReactNode }) => {
   const { user } = useAppContext();
-  const navigate = useNavigate();
   if (!user) {
-    navigate('/login');
-    return null;
+    return <Navigate to="/login" replace />;
   }
   return <>{children}</>;
 };
@@ -83,11 +81,11 @@ function AppContent() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/forgot-password" element={<ForgotPassword />} />
-          <Route path="/" element={<ProtectedRoute><Home /></ProtectedRoute>} />
+          <Route path="/" element={<Home />} />
           <Route path="/input" element={<ProtectedRoute><InputPage /></ProtectedRoute>} />
           <Route path="/patient" element={<ProtectedRoute><PatientPage /></ProtectedRoute>} />
           <Route path="/result" element={<ProtectedRoute><ResultPage /></ProtectedRoute>} />
-          <Route path="/methodology" element={<ProtectedRoute><Methodology /></ProtectedRoute>} />
+          <Route path="/methodology" element={<Methodology />} />
           <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
         </Routes>
       </main>
