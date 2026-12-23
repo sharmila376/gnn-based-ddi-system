@@ -13,7 +13,7 @@ const Home = () => {
         transition={{ duration: 0.5 }}
       >
         <img
-          src="/landing2.jpg"
+          src="/landing.jpg"
           alt="Drug-Drug Interaction Detection"
           className="w-full max-w-3xl mx-auto mb-10 rounded-3xl shadow-xl border border-gray-100 object-cover"
         />
