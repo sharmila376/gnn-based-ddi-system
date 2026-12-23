@@ -12,6 +12,12 @@ const Home = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >
+        <img
+          src="/landing1.jpg"
+          alt="Drug-Drug Interaction Detection"
+          className="w-full max-w-3xl mx-auto mb-10 rounded-3xl shadow-xl border border-gray-100 object-cover"
+        />
+
         <h1 className="text-5xl font-extrabold text-blue-900 mb-6 leading-tight">
           Graph Neural Network-Based <br />
           <span className="text-blue-600">Drug-Drug Interaction Detection</span>
